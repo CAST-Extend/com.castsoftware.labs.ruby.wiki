@@ -139,11 +139,15 @@ This translates to the following in CAST Enlighten: 
 | useLink        | Ruby Class          | Ruby Class          | ActiveRecord |
 | callLink        | Ruby Class/Module/method         | Ruby Method          |  |
 | includeLink        | Ruby Module         | Ruby Module          |  |
+| accessLink        | Ruby Class        | Database Table or View        |  |
+| callLink        | HAML source file       | Ruby Method       |  |
 
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
-![All Links](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.tws.scheduler/main/Screenshot%202024-03-20%20120624.jpg)
+![All Links](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.ruby/main/InheritLink.jpg)
+![All Links](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.ruby/main/accessLink.jpg)
+![All Links](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.ruby/main/useLinkandcallLink.jpg)
 <a name="rules"></a>
 ## List of quality rules
 none
