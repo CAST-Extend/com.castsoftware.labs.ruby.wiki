@@ -110,7 +110,7 @@ Contact you application team or scheduling team for source code.
 <a name="analysis"></a>
 ## Analysis processing
 
-Analyze your delivered application source code in the CAST Management Studio using a User Defined UA Job by Selecting Ruby from the technology list.
+Analyze your delivered application source code in the console using a User Defined UA Job by Selecting Ruby from the technology list.
 
 ## Checks to be performed upon analysis
 
