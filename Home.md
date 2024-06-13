@@ -169,3 +169,6 @@ setting TCC entry points
 
 ## Version 1.0.0 Release Notes
 * Initial version created by Cast Labs Community.
+
+## Version 1.0.1 Release Notes
+* Included new patterns for method linkage.
